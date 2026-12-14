@@ -1,0 +1,29 @@
+# Shortcuts for cargo-make (`makers`). The pnpm commands in README.md do the same.
+#   makers install           first time only
+#   makers pass 02           start an attempt at react/02 (C++: makers pass cpp01)
+#   makers test 02           run the React tests whose path contains 02
+#   makers watch 02          the same, again on every save
+#   makers cpp 01            compile and test your newest attempt at cpp/01
+
+[config]
+skip_core_tasks = true
+
+[tasks.install]
+command = "pnpm"
+args = ["install"]
+
+[tasks.pass]
+command = "pnpm"
+args = ["new-pass", "${@}"]
+
+[tasks.test]
+command = "pnpm"
+args = ["exec", "jest", "${@}"]
+
+[tasks.watch]
+command = "pnpm"
+args = ["exec", "jest", "--watchAll", "${@}"]
+
+[tasks.cpp]
+command = "pnpm"
+args = ["cpp", "${@}"]
