@@ -79,6 +79,11 @@ React Testing Library, as in CoderPad-style interviews. The C++ track is describ
 It is generated from the book's sources, so a pull request can't be merged here directly.
 Issues are welcome: a test that is wrong, a README that is unclear, a setup that fails.
 
+## Citing
+
+If you use these exercises, cite the book: see [Cite this book](https://learn.andrewcomputing.com/#cite).
+GitHub's "Cite this repository" button, in the sidebar, gives the same citation.
+
 ## License
 
 The code (starters, tests, scripts) is under the MIT License; see [LICENSE](LICENSE). The
