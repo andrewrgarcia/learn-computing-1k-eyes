@@ -1,6 +1,6 @@
-# Exercises for *Computing Through 1000 Eyes*
+# Exercises for *Computing Through 100 Eyes*
 
-The practice problems from [*Computing Through 1000 Eyes*](https://learn.andrewcomputing.com),
+The practice problems from [*Computing Through 100 Eyes*](https://learn.andrewcomputing.com),
 a free online book of computer science by Andrew R. Garcia. Each problem is a task, a starter
 file you fill in, and tests that tell you when it works. Each problem's README says which
 chapters to read first.

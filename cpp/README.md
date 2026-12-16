@@ -2,7 +2,7 @@
 
 Each structure is written from scratch, with no STL container doing the work for you.
 
-**Read first:** chapters 1 to 4 of the online book, [*Computing Through 1000 Eyes*](https://learn.andrewcomputing.com),
+**Read first:** chapters 1 to 4 of the online book, [*Computing Through 100 Eyes*](https://learn.andrewcomputing.com),
 then the chapters named in each problem's README.
 
 Every problem has a README (the task and a time limit), a starter `.cpp` you fill in, and

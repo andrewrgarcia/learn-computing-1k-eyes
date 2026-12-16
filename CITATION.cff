@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "These exercises belong to the book Computing Through 1000 Eyes. If you use them, please cite the book."
-title: "Exercises for Computing Through 1000 Eyes"
+message: "These exercises belong to the book Computing Through 100 Eyes. If you use them, please cite the book."
+title: "Exercises for Computing Through 100 Eyes"
 type: software
 authors:
   - family-names: "Garcia"
@@ -11,7 +11,7 @@ url: "https://learn.andrewcomputing.com"
 license: MIT
 preferred-citation:
   type: book
-  title: "Computing Through 1000 Eyes"
+  title: "Computing Through 100 Eyes"
   authors:
     - family-names: "Garcia"
       given-names: "Andrew R."
