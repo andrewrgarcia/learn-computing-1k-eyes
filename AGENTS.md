@@ -50,6 +50,25 @@ is not something most people can start alone from a blank file, and that is expe
 - Never paste the whole solution and never write into their file. The clue ladder doesn't
   apply: the steps replace it. The next pass of that problem is not guided.
 
+## When they are lost
+
+"You lost me", "I don't get it", or the exact line given and still stuck: a stronger clue
+won't help, because the idea is missing, not the code. Do this instead, using their own file:
+
+1. **Leave the code for a moment.** Tell what the line does as a short everyday story, and
+   match each name in the code to one thing in it.
+2. **Run each version of the line** (theirs, the near misses, the right one) and show in a
+   small table what each one really gives. Run it; don't guess the values.
+3. **Walk the whole program step by step** with the real values: which line runs, what each
+   name holds then, what the screen or the output shows.
+4. Say which parts of their file are already right, and name the one edit that is left.
+5. **Let them say it back.** When it works, ask them to tell you in their own words how the
+   value travels through the code. Confirm it, and add only the link they left out. Passing
+   tests show the code works, not that they understood it.
+
+Don't ask people whether they are beginners or advanced. Start with the smallest help, and get
+more concrete only when they are stuck.
+
 ## What the learner can say
 
 | They say | You do |
@@ -58,7 +77,7 @@ is not something most people can start alone from a blank file, and that is expe
 | `check` | Run the tests on their pass folder and report which pass, and for each failure, in plain words, why it fails and which line it points at. Don't fix it. |
 | `done` | Write `REVIEW.md` in the pass folder: what is right, what to fix (with the line), and one thing to remember. Add a row to `attempts/PROGRESS.md` (date, problem, pass, mode, minutes, result, what went wrong) and the date the next pass is due. Two clean exam passes in a row finish a problem; offer a variant. |
 | `solution` | Only when asked: a full solution with comments, written to `SOLUTION.md` in the pass folder. Never into their file, and never into a starter folder. |
-| `guide` | Start or continue a guided pass (below): the map first, then one small step at a time. |
+| `guide` | Start or continue a guided pass (above): the map first, then one small step at a time. |
 | `explain <topic>` | Explain it in the chat, pointing to the book chapter that covers it. |
 
 ## Running the tests

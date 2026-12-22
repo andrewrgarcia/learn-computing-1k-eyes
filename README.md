@@ -52,8 +52,10 @@ autocomplete off, so the code you write is your own.
 You can also work with an AI coding assistant beside your editor. Open this folder in it:
 `AGENTS.md` tells it how to tutor without solving the problem for you. Then talk to it in
 plain words, or use the short forms: `learn 02` (or `pair 02`, `exam 02`) to start,
+`guide 02` to be walked through a hard problem one small step at a time,
 `clue` for the next hint, `check` to run the tests, `done` for a review, and `solution` only
-when you want the answer. It keeps your progress and the next passes due in
+when you want the answer. If an explanation loses you, say so: it will slow down and explain
+it another way. It keeps your progress and the next passes due in
 `attempts/PROGRESS.md`.
 
 ## Problems

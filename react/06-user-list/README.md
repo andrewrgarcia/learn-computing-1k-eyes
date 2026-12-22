@@ -10,8 +10,9 @@ that returns a Promise resolving to an array of users like `{ id: 1, name: 'Ana'
 - If the promise rejects with an error, remove the loading text and render
   `<p>Error: MESSAGE</p>`, where MESSAGE is `error.message`.
 
-New this time: `useEffect` and async tests. The tests use `await screen.findByText(...)`,
-which keeps checking until the text shows up.
+Do 05b DailyWord first: it has the same effect, with one word instead of a list and no
+errors. New this time: handling a promise that rejects. The tests use
+`await screen.findByText(...)`, which keeps checking until the text shows up.
 
 How to start (the parts, top to bottom):
 1. **Three pieces of state:** the users once they arrive, whether it is still loading, and
@@ -22,8 +23,8 @@ How to start (the parts, top to bottom):
 3. **The `if`s before `return`:** loading shows "Loading...", an error shows the error.
 4. **The list:** a `<ul>` with one `<li>` per user, as in 04 TodoList and 05 FilterList.
 
-Parts 3 and 4 you have done before. Parts 1 and 2 are new: Chapter 7's `Quote` has the same
-four parts.
+You have done all four parts before, except the error: catching it in part 2 and showing it
+in part 3. Chapter 7's `Quote` does both.
 
 Reading (read it, close it, then solve):
 - Part 2, Chapter 2, State: https://learn.andrewcomputing.com/react/02-state/
