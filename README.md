@@ -65,6 +65,7 @@ when you want the answer. It keeps your progress and the next passes due in
 | `react/03-toggle-message` | ToggleMessage | [Exercise 03](https://learn.andrewcomputing.com/react/exercises/03-toggle-message/) |
 | `react/04-todo-list` | TodoList | [Exercise 04](https://learn.andrewcomputing.com/react/exercises/04-todo-list/) |
 | `react/05-filter-list` | FilterList | [Exercise 05](https://learn.andrewcomputing.com/react/exercises/05-filter-list/) |
+| `react/05b-daily-word` | DailyWord | [Exercise 05b](https://learn.andrewcomputing.com/react/exercises/05b-daily-word/) |
 | `react/06-user-list` | UserList | [Exercise 06](https://learn.andrewcomputing.com/react/exercises/06-user-list/) |
 | `cpp/01-linked-list` | Linked list | [Exercise 01](https://learn.andrewcomputing.com/cpp/exercises/01-linked-list/) |
 | `cpp/02-stack` | Stack on a growing array | [Exercise 02](https://learn.andrewcomputing.com/cpp/exercises/02-stack/) |

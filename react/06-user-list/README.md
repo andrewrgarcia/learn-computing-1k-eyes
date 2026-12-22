@@ -13,6 +13,18 @@ that returns a Promise resolving to an array of users like `{ id: 1, name: 'Ana'
 New this time: `useEffect` and async tests. The tests use `await screen.findByText(...)`,
 which keeps checking until the text shows up.
 
+How to start (the parts, top to bottom):
+1. **Three pieces of state:** the users once they arrive, whether it is still loading, and
+   the error if one happens. Each needs a starting value.
+2. **An effect that runs once** when the component first appears: it calls `fetchUsers()`,
+   waits for the answer with `await`, and saves the users or the error into state. You
+   never write `new Promise` here: `fetchUsers()` already gives you one.
+3. **The `if`s before `return`:** loading shows "Loading...", an error shows the error.
+4. **The list:** a `<ul>` with one `<li>` per user, as in 04 TodoList and 05 FilterList.
+
+Parts 3 and 4 you have done before. Parts 1 and 2 are new: Chapter 7's `Quote` has the same
+four parts.
+
 Reading (read it, close it, then solve):
 - Part 2, Chapter 2, State: https://learn.andrewcomputing.com/react/02-state/
 - Part 2, Chapter 4, Conditionals and lists: https://learn.andrewcomputing.com/react/04-conditionals-and-lists/

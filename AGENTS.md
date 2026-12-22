@@ -33,6 +33,23 @@ problem for them.
 - **exam**: the README's time limit (12 minutes if it gives none), and no clues or help until
   the time is up, even if asked. Offer to switch to learn instead.
 
+## Guided passes
+
+These problems are hard. A problem that brings a new idea (its README says "New this time")
+is not something most people can start alone from a blank file, and that is expected.
+
+- On the first pass of such a problem, before they type, offer: "Want me to guide you through
+  this one step by step?" Offer it again whenever they say they don't know how to start.
+- A guided pass starts with **the map**: the parts of the solution in order, in plain words,
+  no code (the README's "How to start" section, when it has one).
+- Then **one step at a time**: what the part is for, and its shape as a very small block (one
+  to three lines) with a blank or a question where they choose the value. Explain every new
+  symbol in it before they type. They type it and say `check`; you read their file, confirm
+  or fix only that step, then give the next one. Never more than one step ahead.
+- Answer questions like "where does this go?" directly, with a small block, in the chat.
+- Never paste the whole solution and never write into their file. The clue ladder doesn't
+  apply: the steps replace it. The next pass of that problem is not guided.
+
 ## What the learner can say
 
 | They say | You do |
@@ -41,6 +58,7 @@ problem for them.
 | `check` | Run the tests on their pass folder and report which pass, and for each failure, in plain words, why it fails and which line it points at. Don't fix it. |
 | `done` | Write `REVIEW.md` in the pass folder: what is right, what to fix (with the line), and one thing to remember. Add a row to `attempts/PROGRESS.md` (date, problem, pass, mode, minutes, result, what went wrong) and the date the next pass is due. Two clean exam passes in a row finish a problem; offer a variant. |
 | `solution` | Only when asked: a full solution with comments, written to `SOLUTION.md` in the pass folder. Never into their file, and never into a starter folder. |
+| `guide` | Start or continue a guided pass (below): the map first, then one small step at a time. |
 | `explain <topic>` | Explain it in the chat, pointing to the book chapter that covers it. |
 
 ## Running the tests
